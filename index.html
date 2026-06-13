@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Management Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Project Management Tool</h1>
+    <p>Manage your tasks efficiently</p>
+</header>
+
+<div class="container">
+    <div class="task-form">
+        <input type="text" id="taskTitle" placeholder="Task Title">
+        <select id="taskStatus">
+            <option value="Pending">Pending</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Completed">Completed</option>
+        </select>
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <div class="stats">
+        <div>Total: <span id="total">0</span></div>
+        <div>Pending: <span id="pending">0</span></div>
+        <div>Completed: <span id="completed">0</span></div>
+    </div>
+
+    <div id="taskList" class="task-list"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
